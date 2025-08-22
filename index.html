@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vyapaar360 - आपके बिज़नेस का संपूर्ण समाधान</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 300px;
+            max-height: 400px;
+        }
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 350px;
+            }
+        }
+        .gradient-text {
+            background: linear-gradient(90deg, #118AB2, #06D6A0);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            text-fill-color: transparent;
+        }
+        .pulse-button {
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+    </style>
+</head>
+<body class="bg-gray-100 text-[#073B4C]">
+
+    <div class="container mx-auto p-4 md:p-8 max-w-5xl">
+
+        <header class="text-center mb-12">
+            <h1 class="text-4xl md:text-5xl font-bold gradient-text mb-4">हिसाब-किताब की चिंता छोड़ें, व्यापार बढ़ाने पर ध्यान दें!</h1>
+            <p class="text-lg md:text-xl text-gray-600">Vyapaar360 के साथ अपने बिज़नेस को दें वो आज़ादी, जिसका वो हक़दार है।</p>
+        </header>
+
+        <section class="mb-12">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-center">
+                <div class="bg-white p-6 rounded-lg shadow-lg">
+                    <div class="text-5xl mb-2">⏰</div>
+                    <div class="text-4xl font-bold text-[#FF6B6B] mb-2">70%</div>
+                    <p class="font-semibold">व्यापारी अपना कीमती समय हिसाब-किताब में बर्बाद करते हैं।</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-lg">
+                    <div class="text-5xl mb-2">💸</div>
+                    <div class="text-4xl font-bold text-[#FFD166] mb-2">8/10</div>
+                    <p class="font-semibold">बिज़नेस कैश फ्लो की समस्या के कारण असफल हो जाते हैं।</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-lg">
+                    <div class="text-5xl mb-2">📈</div>
+                    <div class="text-4xl font-bold text-[#06D6A0] mb-2">95%</div>
+                    <p class="font-semibold">व्यापारी मानते हैं कि बेहतर अकाउंटिंग से मुनाफा बढ़ सकता है।</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="text-center bg-white p-8 rounded-lg shadow-xl mb-12">
+            <h2 class="text-3xl font-bold mb-4 text-[#118AB2]">Vyapaar360: आपकी सफलता के दो रास्ते</h2>
+            <p class="max-w-3xl mx-auto text-gray-600 mb-8">
+                हम आपके लिए दो शक्तिशाली समाधान लाए हैं। आप चाहें तो खुद हमारे आसान सॉफ्टवेयर से अपना हिसाब मैनेज करें, या फिर हमारी एक्सपर्ट सर्विस लेकर सारी चिंताएं हमें सौंप दें।
+            </p>
+            <div class="chart-container h-64 md:h-80">
+                <canvas id="solutionChoiceChart"></canvas>
+            </div>
+            <p class="mt-4 text-sm text-gray-500 font-semibold">हमारे अधिकतर ग्राहक (75%) टेंशन-फ्री सर्विस लेना पसंद करते हैं, ताकि वे पूरी तरह अपने बिज़नेस पर ध्यान दे सकें।</p>
+        </section>
+
+        <section class="mt-12">
+            <h2 class="text-3xl font-bold text-center mb-8 gradient-text">हमें क्यों चुनें?</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+                <div class="bg-white p-6 rounded-lg shadow-lg">
+                    <div class="text-4xl mb-3">🇮🇳</div>
+                    <h3 class="text-xl font-bold mb-2">भारतीय व्यापारियों के लिए</h3>
+                    <p class="text-gray-600">हम आपकी भाषा और व्यापार की ज़रूरतों को समझते हैं।</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-lg">
+                    <div class="text-4xl mb-3">🤝</div>
+                    <h3 class="text-xl font-bold mb-2">भरोसेमंद सपोर्ट</h3>
+                    <p class="text-gray-600">हम सिर्फ एक सर्विस नहीं, आपके बिज़नेस के पार्टनर हैं।</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-lg">
+                    <div class="text-4xl mb-3">🎯</div>
+                    <h3 class="text-xl font-bold mb-2">सटीक और प्रोफेशनल</h3>
+                    <p class="text-gray-600">गलतियों को खत्म करें और अपने बिज़नेस को प्रोफेशनल बनाएं।</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="mt-12">
+            <h2 class="text-3xl font-bold text-center mb-8 gradient-text">हमारे खुश ग्राहकों की सफलता की कहानियाँ</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-white p-6 rounded-lg shadow-lg flex flex-col">
+                    <h3 class="font-bold text-xl text-[#073B4C] mb-2">🌟 R.K.Y. Vegetable</h3>
+                    <p class="text-4xl mb-4">👨‍💼</p>
+                    <blockquote class="text-gray-600 italic border-l-4 border-[#118AB2] pl-4 mb-4 flex-grow">"शाम को दुकान कागजों के ढेर में बदल जाती थी। अब मैं बस WhatsApp पर लेन-देन भेज देता हूँ और आपकी टीम प्रोफेशनल बिल बनाकर पेमेंट भी फॉलो-अप कर लेती है। यह खर्चा नहीं, मेरे बिज़नेस और सुकून के लिए एक निवेश है।"</blockquote>
+                    <p class="font-semibold text-right">- राजीव यादव, गाजियाबाद</p>
+                    <div class="mt-4 pt-4 border-t grid grid-cols-3 gap-2 text-center">
+                        <div><p class="font-bold text-lg text-green-500">📈 50%</p><p class="text-sm">ज्यादा फायदा</p></div>
+                        <div><p class="font-bold text-lg text-blue-500">⏰ 80%</p><p class="text-sm">समय की बचत</p></div>
+                        <div><p class="font-bold text-lg text-yellow-500">😊 100%</p><p class="text-sm">ग्राहक संतुष्टि</p></div>
+                    </div>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-lg flex flex-col">
+                    <h3 class="font-bold text-xl text-[#073B4C] mb-2">🥛 जनता डेयरी</h3>
+                    <p class="text-4xl mb-4">🧑‍🍳</p>
+                    <blockquote class="text-gray-600 italic border-l-4 border-[#06D6A0] pl-4 mb-4 flex-grow">"मेरी डेयरी में रोज़ाना 10+ प्रोडक्ट्स का हिसाब रखना पड़ता था। कॉपी में सब गड़बड़ हो जाता था। अब Vyapaar360 से सभी डेयरी प्रोडक्ट्स का हिसाब एक जगह! मुझे पता रहता है कि कौन सा प्रोडक्ट ज्यादा बिकता है और कहाँ ज्यादा फायदा है।"</blockquote>
+                    <p class="font-semibold text-right">- शहज़ाद तोमर, नॉएडा</p>
+                    <div class="mt-4 pt-4 border-t grid grid-cols-3 gap-2 text-center">
+                        <div><p class="font-bold text-lg text-green-500">🥛 10+</p><p class="text-sm">डेयरी प्रोडक्ट्स</p></div>
+                        <div><p class="font-bold text-lg text-blue-500">💰 90%</p><p class="text-sm">पेमेंट में सुधार</p></div>
+                        <div><p class="font-bold text-lg text-yellow-500">📊</p><p class="text-sm">प्रोडक्ट-वाइज रिपोर्ट</p></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="mt-12">
+            <h2 class="text-3xl font-bold text-center mb-8 gradient-text">हमारे प्लान्स और कीमतें</h2>
+            
+            <div class="bg-white p-8 rounded-lg shadow-2xl text-center border-t-8 border-[#06D6A0] mb-12 relative">
+                <span class="absolute top-0 -translate-y-1/2 left-1/2 -translate-x-1/2 bg-[#06D6A0] text-white px-4 py-2 text-md font-bold rounded-full shadow-lg">प्रीमियम सर्विस</span>
+                <h3 class="font-bold text-2xl mb-2 text-[#073B4C]">पार्ट-टाइम अकाउंटिंग सर्विस</h3>
+                <p class="text-gray-500 mb-4">उनके लिए जो सिर्फ अपने बिज़नेस पर ध्यान देना चाहते हैं।</p>
+                <p class="text-5xl font-bold my-4">₹10,000<span class="text-xl font-normal text-gray-600">/महीना</span></p>
+                <ul class="space-y-3 text-left my-8 max-w-md mx-auto">
+                    <li class="flex items-center"><span class="text-green-500 mr-2">✔</span> इनवॉइस प्रबंधन (बनाना और भेजना)</li>
+                    <li class="flex items-center"><span class="text-green-500 mr-2">✔</span> ग्राहक और लेजर प्रबंधन</li>
+                    <li class="flex items-center"><span class="text-green-500 mr-2">✔</span> भुगतान ट्रैकिंग और फॉलो-अप</li>
+                    <li class="flex items-center"><span class="text-green-500 mr-2">✔</span> मासिक बिज़नेस रिपोर्ट</li>
+                    <li class="flex items-center"><span class="text-green-500 mr-2">✔</span> समर्पित अकाउंट सपोर्ट</li>
+                </ul>
+                <a href="https://wa.me/918851666208?text=नमस्ते%2C%20मैं%20आपकी%20Vyapaar360%20प्रीमियम%20अकाउंटिंग%20सर्विस%20(₹10,000/माह)%20के%20बारे%20में%20जानना%20चाहता%20हूँ।" target="_blank" class="bg-[#06D6A0] text-white font-bold py-3 px-8 rounded-full hover:opacity-90 transition-opacity text-lg pulse-button">हाँ, मुझे यह सर्विस चाहिए</a>
+            </div>
+
+            <h3 class="text-2xl font-bold text-center mb-4 text-[#118AB2]">या, हमारा सॉफ्टवेयर खुद इस्तेमाल करें</h3>
+            <div class="text-center mb-8">
+                <a href="https://code-with-suraj.github.io/Rasad-Pro/" target="_blank" class="bg-[#118AB2] text-white font-bold py-2 px-6 rounded-full hover:bg-blue-800 transition-colors">
+                    सॉफ्टवेयर के बारे में और जानें
+                </a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-lg shadow-lg text-center border-t-4 border-gray-400 flex flex-col">
+                    <h3 class="font-bold text-xl mb-2">फ्री ट्रायल</h3>
+                    <p class="text-4xl font-bold mb-4">₹0</p>
+                    <p class="text-gray-500 mb-6">3 दिन मुफ्त</p>
+                    <ul class="space-y-3 text-left flex-grow">
+                        <li>✅ सभी फीचर्स</li>
+                        <li>✅ 10 बिल तक</li>
+                        <li>✅ फोन सपोर्ट</li>
+                        <li>✅ कोई पैसा नहीं</li>
+                    </ul>
+                    <a href="https://wa.me/918851666208?text=नमस्ते%2C%20मैं%20Vyapaar360%20सॉफ्टवेयर%20का%20फ्री%20ट्रायल%20शुरू%20करना%20चाहता%20हूँ।" target="_blank" class="mt-6 bg-gray-600 text-white font-bold py-2 px-6 rounded-full hover:bg-gray-700 transition-colors">ट्रायल शुरू करें</a>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-2xl text-center border-t-4 border-[#118AB2] relative flex flex-col">
+                    <span class="absolute top-0 -translate-y-1/2 left-1/2 -translate-x-1/2 bg-[#118AB2] text-white px-3 py-1 text-sm font-bold rounded-full">सबसे लोकप्रिय</span>
+                    <h3 class="font-bold text-xl mb-2">मासिक प्लान</h3>
+                    <p class="text-4xl font-bold mb-4">₹499</p>
+                    <p class="text-gray-500 mb-6">प्रति महीना</p>
+                    <ul class="space-y-3 text-left flex-grow">
+                        <li>✅ असीमित बिल</li>
+                        <li>✅ असीमित ग्राहक</li>
+                        <li>✅ 24/7 सपोर्ट</li>
+                        <li>✅ डेटा बैकअप</li>
+                    </ul>
+                     <a href="https://wa.me/918851666208?text=नमस्ते%2C%20मैं%20Vyapaar360%20सॉफ्टवेयर%20का%20मासिक%20प्लान%20(₹499/माह)%20लेना%20चाहता%20हूँ।" target="_blank" class="mt-6 bg-[#118AB2] text-white font-bold py-2 px-6 rounded-full hover:bg-blue-800 transition-colors">अभी खरीदें</a>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-lg text-center border-t-4 border-gray-400 flex flex-col">
+                    <h3 class="font-bold text-xl mb-2">3 महीने प्लान</h3>
+                    <p class="text-4xl font-bold mb-4">₹1199</p>
+                    <p class="text-green-600 font-semibold mb-6">₹298 की बचत!</p>
+                    <ul class="space-y-3 text-left flex-grow">
+                        <li>✅ सभी प्रीमियम फीचर्स</li>
+                        <li>✅ प्राथमिकता सपोर्ट</li>
+                        <li>✅ फ्री अपडेट</li>
+                        <li>✅ व्यापार सलाह</li>
+                    </ul>
+                     <a href="https://wa.me/918851666208?text=नमस्ते%2C%20मैं%20Vyapaar360%20सॉफ्टवेयर%20का%203%20महीने%20वाला%20प्लान%20(₹1199)%20लेना%20चाहता%20हूँ।" target="_blank" class="mt-6 bg-gray-600 text-white font-bold py-2 px-6 rounded-full hover:bg-gray-700 transition-colors">अभी खरीदें</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="mt-12 text-center bg-gradient-to-r from-[#118AB2] to-[#06D6A0] text-white p-8 rounded-lg shadow-xl">
+             <h2 class="text-3xl font-bold mb-4">बात करने के लिए तैयार हैं?</h2>
+             <p class="mb-6">अपने बिज़नेस को नई ऊंचाइयों पर ले जाने के लिए आज ही हमसे संपर्क करें।</p>
+             <div class="flex flex-col md:flex-row justify-center items-center gap-6">
+                <div class="bg-white/20 p-4 rounded-lg">
+                    <span class="text-2xl">📞</span>
+                    <p class="font-semibold mt-2">फोन करें</p>
+                    <a href="tel:+918851666208" class="font-bold text-lg hover:underline">+918851666208</a>
+                </div>
+                 <div class="bg-white/20 p-4 rounded-lg">
+                    <span class="text-2xl">💬</span>
+                    <p class="font-semibold mt-2">WhatsApp करें</p>
+                    <a href="https://wa.me/918851666208?text=नमस्ते%2C%20मैंने%20आपका%20Vyapaar360%20इन्फोग्राफिक%20देखा%20और%20मैं%20आपकी%20अकाउंटिंग%20सर्विस%2Fसॉफ्टवेयर%20के%20बारे%20में%20और%20जानना%20चाहता%20हूँ।" target="_blank" class="font-bold text-lg hover:underline">+918851666208</a>
+                </div>
+                 <div class="bg-white/20 p-4 rounded-lg">
+                    <span class="text-2xl">📧</span>
+                    <p class="font-semibold mt-2">ईमेल भेजें</p>
+                    <a href="mailto:suraj.gasdevelopera@gmail.com" class="font-bold text-lg hover:underline">suraj.gasdevelopera@gmail.com</a>
+                </div>
+             </div>
+        </section>
+
+        <footer class="text-center mt-12 pt-8 border-t">
+            <h2 class="text-3xl font-bold gradient-text mb-4">अब हिसाब-किताब बनेगा आपकी ताकत!</h2>
+            <p class="text-gray-600 mb-6">आज ही अपने बिज़नेस को सफलता की नई सीढ़ी पर चढ़ाएं।</p>
+            <a href="tel:+918851666208" class="bg-gradient-to-r from-[#118AB2] to-[#06D6A0] text-white font-bold py-3 px-8 rounded-full hover:opacity-90 transition-opacity">
+                अभी कॉल करें
+            </a>
+        </footer>
+
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            function wrapLabels(label) {
+                const maxLength = 16;
+                if (typeof label !== 'string' || label.length <= maxLength) {
+                    return label;
+                }
+                const words = label.split(' ');
+                const lines = [];
+                let currentLine = '';
+                for (const word of words) {
+                    if ((currentLine + ' ' + word).length > maxLength && currentLine.length > 0) {
+                        lines.push(currentLine);
+                        currentLine = word;
+                    } else {
+                        if (currentLine.length > 0) {
+                            currentLine += ' ' + word;
+                        } else {
+                            currentLine = word;
+                        }
+                    }
+                }
+                lines.push(currentLine);
+                return lines;
+            }
+
+            const tooltipTitleCallback = function(tooltipItems) {
+                const item = tooltipItems[0];
+                let label = item.chart.data.labels[item.dataIndex];
+                if (Array.isArray(label)) {
+                    return label.join(' ');
+                } else {
+                    return label;
+                }
+            };
+
+            const solutionChoiceCanvas = document.getElementById('solutionChoiceChart');
+            if (solutionChoiceCanvas) {
+                const solutionChoiceCtx = solutionChoiceCanvas.getContext('2d');
+                new Chart(solutionChoiceCtx, {
+                    type: 'doughnut',
+                    data: {
+                        labels: ['सॉफ्टवेयर (DIY)', 'सर्विस (पसंदीदा विकल्प)'],
+                        datasets: [{
+                            label: 'ग्राहक की पसंद',
+                            data: [25, 75],
+                            backgroundColor: ['#118AB2', '#06D6A0'],
+                            borderColor: '#FFFFFF',
+                            borderWidth: 4
+                        }]
+                    },
+                    options: {
+                        responsive: true,
+                        maintainAspectRatio: false,
+                        plugins: {
+                            legend: {
+                                position: 'bottom',
+                            },
+                            tooltip: {
+                                callbacks: {
+                                    title: tooltipTitleCallback
+                                }
+                            }
+                        }
+                    }
+                });
+            }
+
+            const costComparisonCanvas = document.getElementById('costComparisonChart');
+            if (costComparisonCanvas) {
+                const costComparisonCtx = costComparisonCanvas.getContext('2d');
+                new Chart(costComparisonCtx, {
+                    type: 'bar',
+                    data: {
+                        labels: ['फुल-टाइम अकाउंटेंट', 'Vyapaar360 सर्विस'],
+                        datasets: [{
+                            label: 'मासिक खर्च (₹)',
+                            data: [25000, 10000],
+                            backgroundColor: ['#FF6B6B', '#06D6A0'],
+                            barPercentage: 0.6,
+                            borderRadius: 5
+                        }]
+                    },
+                    options: {
+                        responsive: true,
+                        maintainAspectRatio: false,
+                        scales: {
+                            y: {
+                                beginAtZero: true,
+                                ticks: {
+                                    callback: function(value) {
+                                        return '₹' + value / 1000 + 'k';
+                                    }
+                                }
+                            }
+                        },
+                        plugins: {
+                            legend: {
+                                display: false
+                            },
+                            tooltip: {
+                                callbacks: {
+                                    title: tooltipTitleCallback
+                                }
+                            }
+                        }
+                    }
+                });
+            }
+        });
+    </script>
+</body>
+</html>
